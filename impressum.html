@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum – Fabian Gottfried</title>
+  <meta name="robots" content="noindex, follow">
+  <style>
+    :root {
+      --bg: #fbfbfa;
+      --text: #1f2328;
+      --muted: #5c636b;
+      --rule: #dfe2e5;
+      --link: #1f5fa8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16181b;
+        --text: #e6e8ea;
+        --muted: #a0a6ad;
+        --rule: #2e3237;
+        --link: #8cb8ec;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 5rem;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 3rem;
+      color: var(--muted);
+      font-size: 0.9375rem;
+      text-decoration: none;
+    }
+    .back:hover { color: var(--text); }
+    h1 {
+      margin: 0 0 2.5rem;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+    }
+    section {
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--rule);
+    }
+    h2 {
+      margin: 0 0 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    p, address {
+      margin: 0;
+      font-style: normal;
+    }
+    a { color: var(--link); text-underline-offset: 0.15em; }
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Zur Startseite</a>
+
+    <h1>Impressum</h1>
+
+    <section>
+      <h2>Angaben gemäß § 5 DDG</h2>
+      <address>
+        Fabian Gottfried<br>
+        Sylvensteinstraße 5<br>
+        81369 München<br>
+        Deutschland
+      </address>
+    </section>
+
+    <section>
+      <h2>Kontakt</h2>
+      <p>E-Mail: <a href="mailto:fabian@fabiangottfried.de">fabian@fabiangottfried.de</a></p>
+    </section>
+
+    <section>
+      <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+      <address>
+        Fabian Gottfried
+      </address>
+    </section>
+  </main>
+</body>
+</html>
