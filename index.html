@@ -3,90 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fabian Anton Gottfried</title>
+  <title>Fabian Anton Gottfried M.&nbsp;Sc.&nbsp;(TUM)</title>
   <meta name="description" content="Mathematician in Munich working on biological modelling, differential equations and statistical learning.">
-  <link rel="stylesheet" href="file.css">
+  <script src="Scripts/theme.js"></script>
+  <link rel="stylesheet" href="Styles/style.css">
+  <script src="Scripts/background.js" defer></script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <nav class="navbar">
-  <div class="nav-inner">
-    <a href="#" class="nav-name">Fabian Gottfried</a>
-    <ul class="nav-links">
-      <li><a href="#about">About me</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#code">Code</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#imprint">Imprint</a></li>
-    </ul>
-  </div>
-</nav>
-  <header>
-    <h1>Fabian Anton Gottfried</h1>
-    <p><strong>Mathematics · Theoretical Biology</strong></p>
-  </header>
+  <nav class="navbar" aria-label="Main">
+    <div class="wrap nav-inner">
+      <a href="#about" class="nav-name">Fabian Gottfried</a>
+      <ul class="nav-links">
+        <li><a href="#project">Project</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#code">Code</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode">
+        <span class="track"><span class="thumb">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        </span></span>
+      </button>
+    </div>
+  </nav>
 
   <main>
-    <section id="about">
-      <h2>About me</h2>
-      <p>Mathematician passionate about biological modelling, differential equations, statistical learning and coding.</p>
+    <header id="about" class="intro" data-backdrop="orbit">
+      <div class="wrap intro-grid">
+        <img class="portrait" src="Pictures/portrait.jpg" width="720" height="889" alt="Portrait of Fabian Anton Gottfried">
+        <div>
+          <h1>Fabian Anton Gottfried <span class="degree">M.&nbsp;Sc.&nbsp;(TUM)</span></h1>
+          <p class="field">Mathematics · Theoretical Biology</p>
+          <p class="about">Mathematician in Munich, passionate about biological modelling, differential equations, statistical learning and coding.</p>
+          <p class="open-to">I am currently open to research positions and collaborations.</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:fabian@fabiangottfried.de">Email me</a>
+            <a class="button" href="https://github.com/Fabian2001Anton">GitHub</a>
+            <a class="button" href="https://huggingface.co/Fabian2001Anton">Hugging Face</a>
+            <a class="button" href="https://github.com/Fabian2001Anton/Master_Thesis/blob/main/Fabian%20Gottfried%20Masterarbeit.pdf">Master thesis (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="project" class="section project" data-backdrop="network">
+      <div class="wrap">
+        <p class="kicker">Current project</p>
+        <h2>Teaching a language model to say “I’m not sure” about hospital data</h2>
+        <p class="lead">I am working on a language model that answers plain-English questions about a hospital database. It shows the database query (SQL) next to each answer, so you can check it. Everything runs on one computer, and no patient data leaves it.</p>
+        <p class="lead">In a clinic, a wrong number can do more harm than no number. That is why the model says so when it isn’t sure. In tests so far, it is clearly better than the open model I started from.</p>
+        <p class="notes">A research project, not a medical device, using only open, de-identified data: EHRSQL 2024 and EHRSQL 2022 (CC BY 4.0); MIMIC-III and MIMIC-IV Clinical Database Demos, PhysioNet (ODbL). Base model: Snowflake Arctic-Text2SQL-R1-7B (Apache-2.0).</p>
+      </div>
     </section>
 
-    <section id="research">
-      <h2>Research</h2>
-      <h3 class="highlight"><a href ="https://github.com/Fabian2001Anton/Master_Thesis/blob/main/Fabian%20Gottfried%20Masterarbeit.pdf">Master Thesis at TUM</a></h3>
-      <p>"Modeling the Uptake of Antibodies Targeting the Transferrin Receptor through the Blood Brain Barrier with Ordinary Differential Equations"</p>
-      <h3 class="highlight">Roche Internship Project</h3>
-      <p>Research project focusing on the volatility of public Chinese Hamster Ovary (CHO)-protein databases</p>
-      <p>Publication forthcoming</p>
-      <h3 class="highlight">Student Project</h3>
-      <strong>Case Studies:</strong> Life Sciences Mathematics at the TUM School of Computation, Information and Technology <br>
-      "Impact of Arabinoxylan and Beta-Glucan on the Diafiltration Process in Beer Dealcoholisation"
-      <h3 class="highlight">Bachelor Thesis at LMU</h3>
-      "Der Satz von Fáry-Milnor" (differential geometry)
+    <section id="research" class="section" data-backdrop="orbit">
+      <div class="wrap row">
+        <h2>Research</h2>
+        <ul class="entries">
+          <li>
+            <p class="meta">Master thesis · TUM</p>
+            <h3>Modeling the Uptake of Antibodies Targeting the Transferrin Receptor through the Blood Brain Barrier with Ordinary Differential Equations</h3>
+            <a href="https://github.com/Fabian2001Anton/Master_Thesis/blob/main/Fabian%20Gottfried%20Masterarbeit.pdf">Read the thesis (PDF)</a>
+          </li>
+          <li>
+            <p class="meta">Internship project · Roche</p>
+            <h3>Volatility of public Chinese Hamster Ovary (CHO) protein databases</h3>
+            <span class="tag">Publication forthcoming</span>
+          </li>
+          <li>
+            <p class="meta">Student project · TUM</p>
+            <h3>Impact of Arabinoxylan and Beta-Glucan on the Diafiltration Process in Beer Dealcoholisation</h3>
+            <p>Case Studies: Life Sciences Mathematics, at the TUM School of Computation, Information and Technology</p>
+          </li>
+          <li>
+            <p class="meta">Bachelor thesis · LMU</p>
+            <h3 lang="de">Der Satz von Fáry-Milnor</h3>
+            <p>Differential geometry</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="code">
-      <h2>Code</h2>
-      <h3 class="highlight"><a href ="https://github.com/Fabian2001Anton/ODE_APP">ODE App</a></h3>
-      <p>An interactive command-line tool for systems of ordinary differential equations (initial value problems). Try it out yourself. It is free an open source. More information on <a href ="https://github.com/Fabian2001Anton/ODE_APP/blob/main/README.md">GitHub</a>.</p>
+    <section id="code" class="section" data-backdrop="orbit">
+      <div class="wrap row">
+        <h2>Code</h2>
+        <div class="code">
+          <h3>ODE App</h3>
+          <p>An interactive command-line tool for systems of ordinary differential equations (initial value problems). Try it out yourself. It is free and open source.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/Fabian2001Anton/ODE_APP">View on GitHub</a>
+            <a class="button" href="https://github.com/Fabian2001Anton/ODE_APP/blob/main/README.md">Read the README</a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <h3 class="highlight">Mathematical Focus Area</h3>
-        <ul>
-          <li>Mathematical Biology</li>
-          <li>Differential Equations</li>
-          <li>Probability, Statistics and Machine Learning</li>
-          <li>Numerical Mathematics</li>
-        </ul>
-      <h3 class="highlight">Language Skills</h3>
-        <ul>
-          <li>German (native)</li>
-          <li>English (fluent)</li>
-        </ul>
-      <h3 class="highlight">Coding and IT Skills</h3>
-        <ul>
-          <li><strong>Python:</strong> extensive experience including the packages Pandas, Matplotlib, SciPy, NumPy, Streamlit</li>
-          <li><strong>Git</strong> (GitHub and GitLab) for version control, collaboration with other developers, and the development of CI/CD pipelines</li>
-          <li><strong>LaTeX</strong> for writing academic papers and presentations</li>
-          <li>Basic coding skills in R, Matlab and C++</li>
-        </ul>
+    <section id="skills" class="section" data-backdrop="kernel">
+      <div class="wrap row">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div>
+            <h3>Language Models and Agents</h3>
+            <ul>
+              <li><strong>LLM training:</strong> profound skills in training large language models, including fine-tuning open models to write SQL</li>
+              <li><strong>Coding agents:</strong> profound skills in working with agents such as Claude Code and OpenCode</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Mathematics</h3>
+            <ul>
+              <li>Mathematical Biology</li>
+              <li>Differential Equations</li>
+              <li>Probability, Statistics and Machine Learning</li>
+              <li>Numerical Mathematics</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Coding and IT</h3>
+            <ul>
+              <li><strong>Python:</strong> extensive experience including the packages Pandas, Matplotlib, SciPy, NumPy, Streamlit</li>
+              <li><strong>Git</strong> (GitHub and GitLab) for version control, collaboration with other developers, and the development of CI/CD pipelines</li>
+              <li><strong>LaTeX</strong> for writing academic papers and presentations</li>
+              <li>Basic coding skills in R, Matlab and C++</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul>
+              <li>German (native)</li>
+              <li>English (fluent)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" data-backdrop="kernel">
+      <div class="wrap row">
+        <h2>Contact</h2>
+        <div class="contact">
+          <div>
+            <p><a class="contact-mail" href="mailto:fabian@fabiangottfried.de">fabian@fabiangottfried.de</a></p>
+            <p>I am currently open to research positions and collaborations, so feel free to write to me.</p>
+            <p>More information about my personal projects is on <a href="https://github.com/Fabian2001Anton">GitHub</a> and <a href="https://huggingface.co/Fabian2001Anton">Hugging Face</a>.</p>
+          </div>
+          <img src="Pictures/alps.jpg" width="744" height="919" loading="lazy" alt="Fabian Gottfried wearing sunglasses on a sunny day in the Alps">
+        </div>
+      </div>
     </section>
   </main>
-  <section id="contact">
-    <footer>
-    <h2>Contact</h2>
-    <a href="mailto:fabian@fabiangottfried.de">Email: fabian@fabiangottfried.de</a> <br><br>
-    <a href="https://github.com/Fabian2001Anton">Personal GitHub Projects</a> <p>more information about personal project on the GitHub page</p>
-    </footer>
-  </section>
-  <section id="imprint">
-    <footer>
-    <h2><a href="impressum.html">Imprint</a></h2>
-    </footer>
-  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Fabian Anton Gottfried M.&nbsp;Sc.&nbsp;(TUM)</span>
+      <a href="impressum.html">Imprint</a>
+    </div>
+  </footer>
+
+  <script>
+    // Marks the section currently in view in the navigation
+    const links = [...document.querySelectorAll('.nav-links a')];
+    const sections = links.map(a => document.querySelector(a.hash));
+    function markCurrent() {
+      const line = innerHeight * 0.35;
+      const atEnd = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+      let current = sections.findLastIndex(s => s.getBoundingClientRect().top <= line);
+      if (atEnd) current = sections.length - 1;
+      links.forEach((a, i) => i === current
+        ? a.setAttribute('aria-current', 'true')
+        : a.removeAttribute('aria-current'));
+    }
+    addEventListener('scroll', markCurrent, { passive: true });
+    addEventListener('resize', markCurrent);
+    markCurrent();
+  </script>
 </body>
 </html>
